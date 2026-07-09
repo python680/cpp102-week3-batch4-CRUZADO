@@ -1,0 +1,11 @@
+Step 1: START
+Step 2: INPUT The laboratory work score.
+Step 3: INPUT The attendance score.
+Step 4: INPUT The quiz score.
+Step 5: Process the weighted scores:
+Lab Work = Lab Score × 40%
+Attendance = Attendance Score × 20%
+Quiz = Quiz Score × 40%
+Step 6: Process the laboratory standing:
+Lab Standing = (Lab Score × 0.40) + (Attendance Score × 0.20) + (Quiz Score × 0.40)
+Step 7: END

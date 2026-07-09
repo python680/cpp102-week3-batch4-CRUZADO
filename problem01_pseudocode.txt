@@ -1,0 +1,5 @@
+Start
+INPUT The number of snacks.
+INPUT The number of friends.
+Process Divide the total of snacks to total of friends.
+ END

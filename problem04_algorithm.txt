@@ -1,0 +1,5 @@
+Step 1:Start
+Step 2:Input the three project scores.
+Step 3:Process the average score:
+Average = (Score1 + Score2 + Score3) / 3
+Step 4:End

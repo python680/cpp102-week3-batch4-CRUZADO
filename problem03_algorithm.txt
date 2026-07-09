@@ -1,0 +1,5 @@
+Step 1: Start
+Step 2: INPUT The number of kilowatt-hours consumed.
+Step 3: INPUT He fixed rate per kilowatt-hour.
+Step 4: Process he total electric bill:Total Bill = Kilowatt-hours Consumed × Rate.
+Step 5:END

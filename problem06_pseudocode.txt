@@ -1,0 +1,9 @@
+START
+INPUT He fixed daily budget.
+INPUT The number of days.
+INPUT The transportation allowance.
+Process the food/ daily expenses:
+Daily Total = Daily Budget × Number of Days
+Process the monthly budget:
+Monthly Budget = Daily Total + Transportation Allowance
+END

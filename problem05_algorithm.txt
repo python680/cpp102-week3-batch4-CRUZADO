@@ -1,0 +1,7 @@
+Step 1:Start
+Step 2:INPUT the price and quantity of the first school supply item.
+Step 3:INPUT the price and quantity of the second school supply item.
+Step 4:Process Cost1 = Price1 × Quantity1
+               Cost2 = Price2 × Quantity2
+               Cost3 = Price3 × Quantity3
+Step 5:END

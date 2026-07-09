@@ -1,0 +1,4 @@
+START
+INPUT How many radius.
+Process area = 3.1416 * radius * radius.
+END

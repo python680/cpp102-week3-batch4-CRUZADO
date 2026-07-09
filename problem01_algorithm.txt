@@ -1,0 +1,5 @@
+Step 1: Start
+Step 2: INPUT The number of snacks.
+Step 3: INPUT The number of friends.
+Step 4: Process Divide the total of snacks to total of friends.
+Step 5: END
